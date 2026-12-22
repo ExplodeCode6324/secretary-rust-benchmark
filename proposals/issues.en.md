@@ -1,0 +1,25 @@
+# Proposed independent issues
+
+[中文](issues.zh-CN.md) · [Project](../README.md) · [Core v7][v7]
+
+Start with fresh issue numbers, status and findings. Record a feature executor and independent test executor. Freeze interfaces, inputs, expected results and error paths first. Neither acts as independent reviewer. For cross-project dependencies record repository, actual issue, protocol, candidate SHA, readiness evidence and invalidation conditions. Retest affected paths on interface changes. At publication replace proposal references with merged contracts, verify assigned numbers and avoid duplicates.
+
+## B01 · Submit to an empty domain and reconstruct outcomes from logs alone
+
+Deliver independently reproducible black-box infrastructure. Develop offline against frozen protocol samples first. Live integration needs the Core WP07 local interface candidate without waiting for full M1. Supply minimal connectivity to M1, then accept the infrastructure separately. Connectivity proves only the question and answer path.
+
+- [ ] Separate host, runner, grading and archival. Host checks roots, credentials, ports, subprocesses, delivery scope and fixture readiness, freezes build, actual grants and cutoff and manages lifecycle, faults, recovery and cleanup. Refuse startup without proven isolation. Runner lacks administration, direct disk access and control over clocks, approvals, tools and maintenance.
+- [ ] Runner only submits and reads authorized logs. Persist question, domain, restore epoch, takeover, principal, session and original command key first. Submit via main.accept. On lost receipt check the original key only. Never resubmit while uncertain. Reconstruct acceptance, turn, disposition, published answer, parking or failure through snapshot / sync committed events and answers plus authorized evidence.list detail. Separate grants and connections. No private segments. Model fragments never establish publication.
+- [ ] Give two identical texts separate keys and finish in reverse order. Bind each to its own publication, complete same-revision pages and evidence range. Also test lost receipts, duplicate notifications, mid-page revocation, epoch changes, disconnect and cold restart, missing segments, unflushed tails, timeout and late arrival. Verify observation leaves business behavior unchanged across cuts. Mark affected assertions UNKNOWN for lost rights, gaps or ambiguous attribution. Never infer zero or post a replacement.
+- [ ] Verify grading and archival first on known synthetic records without real memory questions. Cover correct, incorrect, missing pages, unfinished, unjudgeable and evaluator failure. Recompute categories, denominators, cutoff and evidence mapping independently. Freeze both revisions and protocol. Replay the archive in a clean environment with identical classification and no live requests. Isolate answers, hidden tests and secrets from the target.
+- [ ] Deliver clean run and recovery commands, fault records, permission counterexamples, redacted manifest and independent acceptance. Request quantitative work only after all facility checks pass on a recorded version. Extend task, trigger and semantic observation against WP09, 10 and 12b interface candidates respectively. Exclude scopes without module evidence.
+
+## B02 · Compare memory and system behavior on accepted infrastructure
+
+Require complete B01 acceptance, evidence capability for the target scope, a frozen candidate and experiment authorization. M4 same-revision ablation needs a testable WP12b candidate. Formal comparison needs WP13 freeze and informs WP14 analysis and WP15 usage decisions. If infrastructure is pending keep functional results and leave quantitative work unexecuted.
+
+- [ ] Pin both SHAs, builds, service and served model, workload revision, window, budgets, reasoning, grants, order, warmup, repeats, retries, tolerances, critical failures, observation, execution and scoring identities and cutoff. Toggle semantics alone with Work, Task, commitments, tools and direct reads fixed. Compare soft reset and segmentation separately. Freeze any old Node candidate separately, separate differing capabilities and distinguish live pages from fixed material.
+- [ ] Check two groups actually evicted, paged back, used and answered. Long tracks additionally require at least two real maintenance, eviction and use cycles. Separate ingestion, foreground, task, maintenance, runner and judge by input. Report calls, tools, prefix, cache, timing, waits, resources, usage and gaps. Do not assume gains without baselines.
+- [ ] Separate planned, executed, observable, evidence-valid, judgeable and passed counts. Report common judgeable differences, variation and counterexamples. Distinguish product, adapter, infrastructure, evidence and judge failures. Unknowns stay unknown. Archive reruns and regrades separately. Never pool different candidates. Return only approved result references.
+
+[v7]: https://github.com/ExplodeCode6324/secretary-rust-core/tree/c6eac53f4cb907c0a6ec4181c0322274a1a25fae/docs/architecture/contracts
